@@ -42,6 +42,10 @@ I'm currently focused on becoming a **job-ready Data Analyst** by building pract
 
 <p align="center">
 
+<a href="https://shelly-portfolio-three.vercel.app/" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
 <a href="mailto:Shellysharma.connect@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
