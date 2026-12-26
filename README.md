@@ -133,6 +133,7 @@ I'm currently focused on becoming a **job-ready Data Analyst** by building pract
 
 ## 🏅 Certifications
 
+- Microsoft Certified: Power BI Data Analyst Associate (PL-300)
 - Google Data Analytics Professional Certificate (Coursera)
 - Google IT Support Professional Certificate (Coursera)
 - HackerRank SQL (Intermediate) Certificate
