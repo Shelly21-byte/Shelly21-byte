@@ -93,6 +93,7 @@ I'm currently focused on becoming a **job-ready Data Analyst** by building pract
 ![Power Query](https://img.shields.io/badge/Power%20Query-742774?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)
 ![Report Builder](https://img.shields.io/badge/Report%20Builder-742774?style=for-the-badge&logo=powerbi&logoColor=white)
 ![Excel](https://img.shields.io/badge/Advanced%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
 
@@ -104,17 +105,15 @@ I'm currently focused on becoming a **job-ready Data Analyst** by building pract
 
 ![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-742774?style=for-the-badge&logo=microsoft&logoColor=white)
 ![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 </p>
 
-### 🌐 Web Development
+### 🤖 Automation & AI
 
 <p align="center">
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+n8n · Google Apps Script · Gemini API · ChatGPT API · Prompt Engineering
 
 </p>
 
@@ -154,14 +153,18 @@ I'm currently focused on becoming a **job-ready Data Analyst** by building pract
 
 ---
 
-### 📊 Data Analyst Intern | Scramblelabs Technology Pvt. Ltd.
+### 📈 Growth Intern | Scramblelabs Technology Pvt. Ltd.
 
 **Hybrid**
 
 📅 **November 2025 – December 2025**
 
-- Built **Python and SQL data-preparation workflows** to clean, transform, and validate datasets, and ran exploratory data analysis (EDA) to deliver reliable inputs for downstream analysis.
-- Translated findings into **Matplotlib visualizations** and authored an end-to-end analytics report documenting methodology, insights, and recommendations.
+- Conducted market and audience research to identify growth opportunities.
+- Supported the planning and execution of outreach and growth campaigns.
+- Assisted with lead tracking, follow-ups, and pipeline coordination.
+- Monitored agreed growth metrics and prepared performance summaries.
+- Coordinated with team members to support campaign execution and improve processes.
+- Completed assigned work and submitted the required project report.
 
 ---
 
