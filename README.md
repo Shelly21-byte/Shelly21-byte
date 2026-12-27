@@ -102,7 +102,7 @@ I'm currently focused on becoming a **job-ready Data Analyst** by building pract
 
 <p align="center">
 
-![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-742774?style=for-the-badge)
+![Microsoft Fabric](assets/badges/microsoft-fabric.svg)
 ![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
@@ -113,10 +113,10 @@ I'm currently focused on becoming a **job-ready Data Analyst** by building pract
 <p align="center">
 
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge)
+![Google Apps Script](assets/badges/google-apps-script.svg)
 ![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![ChatGPT API](https://img.shields.io/badge/ChatGPT%20API-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-5A4FCF?style=for-the-badge)
+![Prompt Engineering](assets/badges/prompt-engineering.svg)
 
 </p>
 
